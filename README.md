@@ -2,11 +2,11 @@
 
 <table>
 <tr>
-<td><video src="https://github.com/user-attachments/assets/d8740291-c79b-434a-a5ed-3c9b2f7dae2d"></video></td>
-<td><video src="https://github.com/user-attachments/assets/eed293e4-42f7-4b14-98d8-a0728b351330"></video></td>
-<td><video src="https://github.com/user-attachments/assets/2bc81e35-2065-48f6-a364-0fd1f330bd03"></video></td>
+<td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/d8740291-c79b-434a-a5ed-3c9b2f7dae2d"></video></td>
+<td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/eed293e4-42f7-4b14-98d8-a0728b351330"></video></td>
+<td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/2bc81e35-2065-48f6-a364-0fd1f330bd03"></video></td>
 </tr>
-<tr><td>bloom_flame</td><td>tree_flame</td><td>rangoli_flame</td></tr>
+<tr><td align="center">bloom_flame</td><td align="center">tree_flame</td><td align="center">rangoli_flame</td></tr>
 </table>
 
 Fractal flames are a clean, mathematical way to make fractals. A flame uses a few simple transforms. A point hops from
