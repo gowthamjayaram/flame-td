@@ -1,3 +1,15 @@
+
+
+https://github.com/user-attachments/assets/2bc81e35-2065-48f6-a364-0fd1f330bd03
+
+
+
+https://github.com/user-attachments/assets/eed293e4-42f7-4b14-98d8-a0728b351330
+
+
+
+https://github.com/user-attachments/assets/d8740291-c79b-434a-a5ed-3c9b2f7dae2d
+
 # flame-td: fractal flames in TouchDesigner
 
 Fractal flames are a clean, mathematical way to make fractals. A flame uses a few simple transforms. A point hops from
