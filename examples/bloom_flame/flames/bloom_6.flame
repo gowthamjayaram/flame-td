@@ -1,0 +1,8 @@
+<flame name="bloom: a dome of flowers" version="flam3 for TouchDesigner (golden_copies and post_bubble are our own bends)" size="800 800" center="0.0 0.0" scale="200.0" rotate="0.0" background="0.0 0.0 0.0" brightness="4.0" gamma="4.0">
+  <xform weight="0.5" color="0.0" symmetry="0.0" gaussian_blur="0.2" coefs="1.0 0.0 0.0 1.0 0.0 0.0"/>
+  <xform weight="20.0" color="0.5" symmetry="0.0" linear="1.0" spherical="0.05" cross="0.015" coefs="-0.222313093 0.610800204 -0.610800204 -0.222313093 0.6 0"/>
+  <finalxform color="0.0" symmetry="1.0" julian="1.0" julian_power="-5" julian_dist="1" golden_copies="0.5" golden_copies_spread="0.88611" golden_copies_radius="1.9" golden_copies_count="10" post_bubble="3.0" coefs="1.0 0.0 0.0 1.0 0.0 0.0"/>
+  <palette count="2" format="RGB">
+FFB861FFB861
+  </palette>
+</flame>
