@@ -1,11 +1,12 @@
 # flame-td: fractal flames in TouchDesigner
+
 <table>
 <tr>
 <td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/3946394e-a1f3-4642-b0d7-56179a692edf"></video></td>
 <td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/a0ddba47-64d0-40fc-b7a3-e6bfca32dfa0"></video></td>
 <td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/1dcbb7d4-1040-424b-a278-daddaf3d65ca"></video></td>
 </tr>
-<tr><td align="center">bloom_flame</td><td align="center">tree_flame</td><td align="center">rangoli_flame</td></tr>
+<tr><td align="center">bloom_flame</td><td align="center">rangoli_flame</td><td align="center">tree_flame</td></tr>
 </table>
 
 Fractal flames are a clean, mathematical way to make fractals. A flame uses a few simple transforms. A point hops from
