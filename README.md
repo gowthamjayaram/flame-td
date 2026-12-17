@@ -1,10 +1,9 @@
 # flame-td: fractal flames in TouchDesigner
-
 <table>
 <tr>
-<td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/d8740291-c79b-434a-a5ed-3c9b2f7dae2d"></video></td>
-<td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/eed293e4-42f7-4b14-98d8-a0728b351330"></video></td>
-<td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/2bc81e35-2065-48f6-a364-0fd1f330bd03"></video></td>
+<td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/3946394e-a1f3-4642-b0d7-56179a692edf"></video></td>
+<td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/a0ddba47-64d0-40fc-b7a3-e6bfca32dfa0"></video></td>
+<td width="33%" valign="top"><video src="https://github.com/user-attachments/assets/1dcbb7d4-1040-424b-a278-daddaf3d65ca"></video></td>
 </tr>
 <tr><td align="center">bloom_flame</td><td align="center">tree_flame</td><td align="center">rangoli_flame</td></tr>
 </table>
